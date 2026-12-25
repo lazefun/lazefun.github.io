@@ -38,10 +38,10 @@ section{padding:clamp(56px,9vh,96px) var(--lado)}
 h2{font-size:clamp(40px,5vw,72px);text-wrap:balance}
 .queda p+p{margin-top:1em}
 
-/* Quatro lâmpadas acesas no escuro */
-.portas{list-style:none;padding:0;margin-top:44px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,3.4vw,56px)}
-.portas li::before{content:"";display:block;aspect-ratio:1;margin-bottom:18px;background:linear-gradient(#fffdf0,#fffdf0) 50% 13%/46% 5% no-repeat,radial-gradient(75% 80% at 50% 12%,color-mix(in srgb,var(--cor),#fff 45%),var(--cor) 38%,color-mix(in srgb,var(--cor),#000 72%) 100%)}
-.portas h3{font-size:clamp(27px,2.3vw,34px);margin-bottom:6px}
+/* Os quatro lugares */
+.lugares{list-style:none;padding:0;margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:48px clamp(20px,3vw,44px)}
+.lugares img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-bottom:16px;background:#000}
+.lugares h3{font-size:clamp(28px,2.6vw,38px);margin-bottom:4px}
 
 .antes{background:var(--papel);color:#17140a;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 7vw}
 .antes h2{color:inherit}
@@ -56,7 +56,8 @@ footer a{padding:8px 0;text-underline-offset:4px}
 @media(max-width:760px){
 .capa{min-height:86vh;justify-content:flex-end;background:linear-gradient(transparent 38%,rgba(16,14,7,.86) 66%,var(--breu)),url(capa.jpg) 68% 0/auto 74% no-repeat}
 .queda,.antes{grid-template-columns:1fr}
-.portas{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lugares{grid-template-columns:1fr;gap:36px}
+.lugares img{aspect-ratio:4/3}
 }
 </style>
 </head>
@@ -81,11 +82,11 @@ footer a{padding:8px 0;text-underline-offset:4px}
 
 <section>
 <h2>Em cada lugar, um som para achar</h2>
-<ul class="portas">
-<li style="--cor:#c9ab2f"><h3>Saguão amarelo</h3><p>A lâmpada que zumbe fora do tom.</p></li>
-<li style="--cor:#7f9491"><h3>Estacionamento</h3><p>O carro que responde à chave.</p></li>
-<li style="--cor:#b0522a"><h3>Túneis de serviço</h3><p>A válvula que chia.</p></li>
-<li style="--cor:#2f97a8"><h3>Piscinas</h3><p>A boia presa ao ralo.</p></li>
+<ul class="lugares">
+<li><img src="saguao.jpg" width="1280" height="720" loading="lazy" alt="Luminária acesa no teto, com uma cordinha pendurada, num saguão de papel de parede amarelo"><h3>Saguão amarelo</h3><p>A lâmpada que zumbe fora do tom.</p></li>
+<li><img src="estacionamento.jpg" width="1280" height="720" loading="lazy" alt="Carro parado num estacionamento escuro, com os faróis acesos"><h3>Estacionamento</h3><p>O carro que responde à chave.</p></li>
+<li><img src="tuneis.jpg" width="1280" height="720" loading="lazy" alt="Válvula vermelha soltando vapor num túnel escuro"><h3>Túneis de serviço</h3><p>A válvula que chia.</p></li>
+<li><img src="piscinas.jpg" width="1280" height="720" loading="lazy" alt="Boia vermelha e branca flutuando sobre um ralo, numa piscina coberta de azulejos"><h3>Piscinas</h3><p>A boia presa ao ralo.</p></li>
 </ul>
 </section>
 
